@@ -1,0 +1,78 @@
+{
+  "duplicates_removed": true,
+  "format": "one_url_per_line_no_header",
+  "global_inventory_exists": true,
+  "invalid_url_entries_dropped": [
+    {
+      "source": "291E10_DEXAIOS_GRAPH_BRAIN_STUDIO_FILE_MANAGER_FULLSCREEN_LABELS_V1.md",
+      "url": "http://"
+    },
+    {
+      "source": "291E10_DEXAIOS_GRAPH_BRAIN_STUDIO_FILE_MANAGER_FULLSCREEN_LABELS_V1.md",
+      "url": "https://"
+    },
+    {
+      "source": "292_10_SERVER_CONTROL_PLANE_LOCAL_READONLY_ROUTE_STABILIZATION\\global_reference_link_inventory.json",
+      "url": "http://"
+    },
+    {
+      "source": "292_10_SERVER_CONTROL_PLANE_LOCAL_READONLY_ROUTE_STABILIZATION\\global_reference_link_inventory.json",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_structured.json",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_structured.json",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_structured.json",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_structured.json",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text.txt",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text.txt",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text.txt",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text.txt",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text_normalized_utf8_best_effort.txt",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text_normalized_utf8_best_effort.txt",
+      "url": "https://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text_normalized_utf8_best_effort.txt",
+      "url": "http://"
+    },
+    {
+      "source": "292_1_SERVER_CONTROL_PLANE_LOCAL_SERVICE_SCAFFOLD\\docx_audit_work\\extracted_text_normalized_utf8_best_effort.txt",
+      "url": "https://"
+    }
+  ],
+  "invalid_url_entries_dropped_count": 16,
+  "output_path": "C:\\Users\\dg71\\Documents\\Codex\\2026-07-05\\3-1-pacotes-c-psulas-que-2\\outputs\\dexaios_all_unique_links_20260705.txt",
+  "project_memory_scanned": "C:\\AIOS\\AIOS OpenAI\\docs\\AIOS_PROJECT_MEMORY",
+  "scanned_text_files_count": 1533,
+  "schema": "dexaios.unique-links-file/v1",
+  "source_global_inventory": "C:\\AIOS\\AIOS OpenAI\\docs\\AIOS_PROJECT_MEMORY\\292_10_SERVER_CONTROL_PLANE_LOCAL_READONLY_ROUTE_STABILIZATION\\global_reference_link_inventory.json",
+  "unique_links_count": 2618
+}
